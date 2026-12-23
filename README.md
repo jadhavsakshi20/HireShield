@@ -2,12 +2,10 @@
 
 **An ML-powered web application that analyzes job and internship postings to identify patterns associated with fraudulent recruitment and help job seekers make safer decisions.**
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.11-blue?logo=python](https://img.shields.io/badge/Python-3.11-blue?logo=python)" />
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?logo=scikitlearn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?logo=scikitlearn)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Deployed-success](https://img.shields.io/badge/Status-Deployed-success)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?logo=streamlit)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-orange?logo=scikitlearn)
+![Status](https://img.shields.io/badge/Status-Deployed-success)
 
 ---
 
@@ -19,7 +17,7 @@ The application analyzes job descriptions and other recruitment-related informat
 
 The project combines data preprocessing, exploratory data analysis, machine learning, model evaluation, and an interactive Streamlit application.
 
-**Live Application:** [Add your Streamlit app URL here]
+**Live Application:** (https://hireshield-7mvt9bn46acunefd4rv8db.streamlit.app/)
 
 **GitHub Repository:** [https://github.com/jadhavsakshi20/HireShield](https://github.com/jadhavsakshi20/HireShield)
 
@@ -54,24 +52,24 @@ HireShield addresses this problem by using machine learning to identify patterns
 
 The dataset contains job advertisements with information about company profiles, job descriptions, requirements, benefits, and other recruitment-related attributes.
 
-| Dataset Information     |  Value |
-| ----------------------- | -----: |
-| Total Records           | 17,880 |
-| Total Original Columns  |     18 |
-| Genuine Job Postings    | 17,014 |
-| Fraudulent Job Postings |    866 |
-| Genuine Postings        | 95.16% |
-| Fraudulent Postings     |  4.84% |
+| Dataset Information | Value |
+|---|---:|
+| Total Records | 17,880 |
+| Total Original Columns | 18 |
+| Genuine Job Postings | 17,014 |
+| Fraudulent Job Postings | 866 |
+| Genuine Postings | 95.16% |
+| Fraudulent Postings | 4.84% |
 
 ### Selected Features
 
 The model uses a combination of text, categorical, and binary features.
 
-| Feature Type | Features                                                                                                             |
-| ------------ | -------------------------------------------------------------------------------------------------------------------- |
-| Text         | Combined job title, company profile, description, requirements, and benefits                                         |
-| Categorical  | Location, department, salary range, employment type, required experience, required education, industry, and function |
-| Binary       | Telecommuting, company logo availability, and application questions                                                  |
+| Feature Type | Features |
+|---|---|
+| Text | Combined job title, company profile, description, requirements, and benefits |
+| Categorical | Location, department, salary range, employment type, required experience, required education, industry, and function |
+| Binary | Telecommuting, company logo availability, and application questions |
 
 **Target Variable:**
 
@@ -84,20 +82,20 @@ The original CSV dataset is not included in this repository. The trained model f
 
 ## 5. Technology Stack
 
-| Technology          | Purpose                                     |
-| ------------------- | ------------------------------------------- |
-| Python              | Core programming language                   |
-| Pandas              | Data manipulation and preprocessing         |
-| NumPy               | Numerical operations                        |
-| Scikit-learn        | Machine learning and feature extraction     |
-| TF-IDF              | Text feature extraction                     |
-| Logistic Regression | Fraud classification                        |
-| Random Forest       | Model comparison                            |
-| RandomOverSampler   | Handling class imbalance during training    |
-| SciPy               | Sparse feature matrix operations            |
-| MySQL               | Database exploration and SQL practice       |
-| Streamlit           | Interactive web application                 |
-| Joblib              | Saving and loading trained model components |
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| Pandas | Data manipulation and preprocessing |
+| NumPy | Numerical operations |
+| Scikit-learn | Machine learning and feature extraction |
+| TF-IDF | Text feature extraction |
+| Logistic Regression | Fraud classification |
+| Random Forest | Model comparison |
+| RandomOverSampler | Handling class imbalance during training |
+| SciPy | Sparse feature matrix operations |
+| MySQL | Database exploration and SQL practice |
+| Streamlit | Interactive web application |
+| Joblib | Saving and loading trained model components |
 
 ---
 
@@ -173,21 +171,21 @@ The final Logistic Regression model was evaluated on an untouched test dataset.
 
 ### Final Test Results
 
-| Evaluation Metric |  Score |
-| ----------------- | -----: |
-| Accuracy          | 96.08% |
-| Precision         | 65.46% |
-| Recall            | 85.41% |
-| F1-Score          | 74.12% |
+| Evaluation Metric | Score |
+|---|---:|
+| Accuracy | 96.08% |
+| Precision | 65.46% |
+| Recall | 85.41% |
+| F1-Score | 74.12% |
 
 ### Confusion Matrix
 
 | Actual / Predicted | Genuine | Fraudulent |
-| ------------------ | ------: | ---------: |
-| Genuine            |   3,211 |        105 |
-| Fraudulent         |      34 |        199 |
+|---|---:|---:|
+| Genuine | 3,211 | 105 |
+| Fraudulent | 34 | 199 |
 
-**Key Observations**
+### Key Observations
 
 - The model correctly identified 199 fraudulent postings out of 233 in the test dataset.
 - Fraud recall of 85.41% indicates that the model detected a large proportion of fraudulent postings.
@@ -398,6 +396,6 @@ Interested in Data Analytics, Machine Learning, and Data-Driven Applications.
 
 ## 16. License
 
-This project is intended for educational and portfolio purposes.
+This project is licensed under the **MIT License**.
 
-first&#x20;
+See the [LICENSE](LICENSE) file for details.
