@@ -355,7 +355,7 @@ The application can be accessed through its public deployment URL without requir
 
 The trained model components are loaded from the repository's `models/` directory.
 
-**Live Demo:** [Add your Streamlit app URL here]
+**Live Demo:** (https://hireshield-7mvt9bn46acunefd4rv8db.streamlit.app/)
 
 ---
 
@@ -398,4 +398,4 @@ Interested in Data Analytics, Machine Learning, and Data-Driven Applications.
 
 This project is licensed under the **MIT License**.
 
-See the [LICENSE](LICENSE) file for details.
+
